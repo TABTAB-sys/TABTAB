@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TABTAB | Tablas Ecológicas de Tabasco</title>
+  <style>
+    :root{
+      --verde:#3f5b2a;
+      --verde2:#6f8a52;
+      --beige:#f5f0df;
+      --crema:#fffaf0;
+      --madera:#b88245;
+      --texto:#2b2b22;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:Arial, Helvetica, sans-serif;background:var(--beige);color:var(--texto);line-height:1.6}
+    header{position:sticky;top:0;z-index:10;background:rgba(245,240,223,.96);border-bottom:1px solid #d8d0b8}
+    nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:18px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.55rem;color:var(--verde)}
+    .logo-mark{width:42px;height:42px;border:3px solid var(--verde);border-radius:14px;display:grid;place-items:center;background:#eef3dd;font-weight:900}
+    .links{display:flex;gap:16px;flex-wrap:wrap;font-size:.94rem}
+    .links a{color:var(--verde);text-decoration:none;font-weight:700}
+    .hero{min-height:86vh;background:linear-gradient(120deg,rgba(63,91,42,.9),rgba(63,91,42,.55)),url('https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1600&q=80') center/cover;display:grid;place-items:center;text-align:center;color:white;padding:70px 20px}
+    .hero h1{font-size:clamp(3rem,8vw,7rem);letter-spacing:4px;line-height:.95}
+    .hero p{max-width:760px;margin:20px auto;font-size:clamp(1.05rem,2.4vw,1.5rem)}
+    .btns{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:800;border:2px solid white}
+    .primary{background:white;color:var(--verde)}.secondary{color:white}
+    section{max-width:1180px;margin:auto;padding:70px 22px}
+    .section-title{font-size:clamp(2rem,4vw,3.3rem);color:var(--verde);margin-bottom:18px;line-height:1.05}
+    .subtitle{font-size:1.12rem;max-width:880px;margin-bottom:26px;color:#4a4a3d}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;align-items:center}
+    .card{background:var(--crema);border:1px solid #ddd3b8;border-radius:24px;padding:24px;box-shadow:0 12px 28px rgba(62,51,26,.08)}
+    .card h3{color:var(--verde);font-size:1.35rem;margin-bottom:10px}
+    .card ul{padding-left:20px}.card li{margin:6px 0}
+    .product{background:linear-gradient(135deg,#fffaf0,#e9dfc4);border-radius:28px;padding:30px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .mock-board{height:300px;border-radius:22px;background:linear-gradient(90deg,#b27a3a,#d2a66a,#9b6731);box-shadow:inset 0 0 0 10px rgba(255,255,255,.28),0 20px 40px rgba(0,0,0,.18);position:relative}
+    .mock-board:after{content:"";position:absolute;right:35px;top:25px;width:34px;height:250px;background:#7c4b22;border-radius:8px;opacity:.85}
+    .price{font-size:2.4rem;color:var(--verde);font-weight:900}
+    .tag{display:inline-block;background:#dfe8cf;color:var(--verde);padding:7px 12px;border-radius:999px;font-weight:800;margin:5px}
+    .foda{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .foda .card{padding:18px}.foda h3{font-size:1.1rem}
+    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    table{width:100%;border-collapse:collapse;background:var(--crema);border-radius:18px;overflow:hidden}
+    th,td{border:1px solid #d8d0b8;padding:14px;text-align:left;vertical-align:top}th{background:#a7a27a;color:white}
+    .campaign{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+    .ad{background:#f9f6ea;border:1px solid #ddd3b8;border-radius:18px;padding:18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}.ad strong{color:var(--verde)}
+    .org{display:grid;gap:14px;text-align:center}.node{background:#dfe8cf;border:2px solid var(--verde);border-radius:18px;padding:15px;font-weight:800}.row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.row .node{min-width:210px}
+    footer{background:var(--verde);color:white;text-align:center;padding:40px 20px;margin-top:40px}
+    footer a{color:#fff;font-weight:800}
+    @media(max-width:850px){.grid,.grid2,.product,.timeline,.foda,.campaign{grid-template-columns:1fr}.links{display:none}.hero{min-height:76vh}.mock-board{height:220px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><div class="logo-mark">T</div> TABTAB</div>
+      <div class="links">
+        <a href="#inicio">Inicio</a><a href="#producto">Producto</a><a href="#filosofia">Filosofía</a><a href="#mercado">Mercado</a><a href="#marketing">Marketing</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div>
+        <h1>TABTAB</h1>
+        <p>De los residuos de Tabasco, construimos soluciones para Tabasco.</p>
+        <p><strong>Emprendimiento de materiales de construcción reciclado orgullosamente tabasqueño.</strong></p>
+        <div class="btns"><a class="btn primary" href="#producto">Ver producto</a><a class="btn secondary" href="#contacto">Cotizar ahora</a></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Innovación local con raíces sostenibles</h2>
+      <div class="grid2">
+        <div class="card"><h3>Introducción</h3><p>TABTAB busca innovar la construcción en Tabasco con tablas hechas de materiales reciclados. El proyecto ofrece una alternativa económica, ecológica y útil para la comunidad, sin olvidar la cultura y estructura local.</p></div>
+        <div class="card"><h3>Nosotros</h3><p>Transformamos residuos que muchas personas consideran desperdicio en materiales funcionales. Queremos crecer desde Tabasco hacia otros estados y países, ayudando al planeta con soluciones prácticas y accesibles.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Nombre y significado</h2>
+      <p class="subtitle">TABTAB viene de “Tablas Tabasco”. El logo se inspira en el glifo maya “te”, que significa árbol, madera o palo. Para la cultura maya, el árbol representa vida, crecimiento y conexión.</p>
+    </section>
+
+    <section id="producto">
+      <h2 class="section-title">Producto principal</h2>
+      <div class="product">
+        <div>
+          <span class="tag">Ecológico</span><span class="tag">Económico</span><span class="tag">Aislante térmico</span><span class="tag">Hecho en Tabasco</span>
+          <h3>Tabla ecológica de coco y aserrín</h3>
+          <p>Material de construcción elaborado con residuos orgánicos como fibra de coco y aserrín. Ideal para proyectos rurales, remodelaciones, negocios locales y espacios que buscan soluciones sostenibles.</p>
+          <p class="price">$140 MXN</p>
+          <p><strong>Costo:</strong> $107 MXN · <strong>Ganancia:</strong> $33 MXN</p>
+          <p><strong>Medidas:</strong> 15 cm de largo × 15 cm de ancho × 1.5 cm de grosor.</p>
+        </div>
+        <div class="mock-board" aria-label="Representación visual de tabla ecológica"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Beneficios y justificación</h2>
+      <div class="grid">
+        <div class="card"><h3>Reduce residuos</h3><p>Aprovecha coco y aserrín para disminuir desperdicios orgánicos.</p></div>
+        <div class="card"><h3>Bajo costo</h3><p>Busca ser accesible para comunidades, constructores y personas que remodelan.</p></div>
+        <div class="card"><h3>Funcionalidad</h3><p>Ayuda a reducir calor y se plantea como material útil para construcción ligera.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Ubicación</h2>
+      <div class="grid2">
+        <div class="card"><h3>Macrolocalización</h3><p>Villahermosa, Centro, Tabasco, México.</p></div>
+        <div class="card"><h3>Microlocalización</h3><p>Plaza 27 de Febrero, colonia Gil y Sáenz “El Águila”, Villahermosa Centro, cerca de la fuente de los Niños Traviesos.</p></div>
+      </div>
+    </section>
+
+    <section id="filosofia">
+      <h2 class="section-title">Nuestra filosofía</h2>
+      <div class="grid">
+        <div class="card"><h3>¿Quiénes somos?</h3><p>Empresa tabasqueña que transforma residuos orgánicos en tablas de construcción ecológicas, accesibles y funcionales para comunidades rurales y agrícolas del sureste de México.</p></div>
+        <div class="card"><h3>Misión</h3><p>Crear tablas de construcción accesibles, útiles y funcionales a partir de residuos orgánicos de Tabasco.</p></div>
+        <div class="card"><h3>Visión</h3><p>Ser una empresa juvenil referente en el sureste de México en materiales de construcción reciclados de bajo costo, con impacto local, sustentable e innovador.</p></div>
+      </div>
+      <div class="grid" style="margin-top:20px">
+        <div class="card"><h3>Valores</h3><ul><li>Sostenibilidad real</li><li>Compromiso local</li><li>Impacto social</li><li>Economía circular</li><li>Accesibilidad</li></ul></div>
+        <div class="card"><h3>Políticas</h3><ul><li>Usar materiales reciclados.</li><li>Mantener calidad.</li><li>Fomentar respeto y trabajo en equipo.</li><li>Ofrecer precios accesibles.</li><li>Cumplir entregas y atención.</li></ul></div>
+        <div class="card"><h3>Objetivo general</h3><p>Perfeccionar el producto, validar su aceptación, crecer la producción y consolidarse como opción ecológica en el sureste.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Objetivos por etapa</h2>
+      <div class="timeline">
+        <div class="card"><h3>Corto plazo</h3><ul><li>Perfeccionar fabricación.</li><li>Hacer pruebas de calidad.</li><li>Promocionar en redes y comunidad.</li><li>Lograr primeras ventas.</li></ul></div>
+        <div class="card"><h3>Mediano plazo</h3><ul><li>Aumentar producción.</li><li>Crear alianzas con constructores, agricultores y negocios.</li><li>Mejorar diseño y variedad.</li><li>Generar ingresos constantes.</li></ul></div>
+        <div class="card"><h3>Largo plazo</h3><ul><li>Reconocimiento en el sureste.</li><li>Distribución a municipios y estados.</li><li>Innovar nuevos materiales ecológicos.</li><li>Generar empleo local.</li></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Análisis FODA</h2>
+      <div class="foda">
+        <div class="card"><h3>Fortalezas</h3><ul><li>Reciclaje</li><li>Sencillo</li><li>Resistente</li></ul></div>
+        <div class="card"><h3>Oportunidades</h3><ul><li>Sustitución</li><li>Desarrollo</li><li>Mejora</li></ul></div>
+        <div class="card"><h3>Debilidades</h3><ul><li>Humedad</li><li>Dependencia</li><li>Variabilidad</li></ul></div>
+        <div class="card"><h3>Amenazas</h3><ul><li>Clima</li><li>Competencia</li><li>Deterioro</li></ul></div>
+      </div>
+    </section>
+
+    <section id="mercado">
+      <h2 class="section-title">Investigación y segmentación de mercado</h2>
+      <p class="subtitle">TABTAB se dirige al sector de materiales de construcción en Villahermosa, con enfoque en paneles ecológicos y accesibles. El público objetivo incluye constructoras rurales, ganaderos, negocios locales, personas que construyen o remodelan, estudiantes de arquitectura e ingeniería y clientes interesados en sostenibilidad.</p>
+      <table>
+        <tr><th>Geográfica</th><th>Demográfica</th><th>Psicográfica</th></tr>
+        <tr>
+          <td>México, Tabasco, Villahermosa. Zona urbana con influencia rural, clima tropical húmedo, calor de 30°C a 38°C y lluvias frecuentes.</td>
+          <td>Hombres y mujeres de 20 a 40 años, ingresos medios a medio-altos, trabajadores de constructoras, ganaderos, universitarios y estudiantes técnicos.</td>
+          <td>Personas prácticas que valoran durabilidad, funcionalidad, inversión a largo plazo, trabajo duro y materiales resistentes.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2 class="section-title">Competencia</h2>
+      <div class="grid">
+        <div class="card"><h3>Panel Rey</h3><p>Precio aproximado: $280–$350 por panel. Más de 35 años en el mercado. Garantías limitadas por defectos de fabricación y calidad.</p></div>
+        <div class="card"><h3>USG Tablaroca</h3><p>Precio aproximado: $300–$380 por panel. Más de 100 años. Algunos sistemas cuentan con garantías de hasta 30 años.</p></div>
+        <div class="card"><h3>Panel W</h3><p>Precio aproximado: $450–$600 por panel. Aproximadamente 15 años. Garantía enfocada en resistencia estructural, aislamiento y durabilidad.</p></div>
+      </div>
+    </section>
+
+    <section id="marketing">
+      <h2 class="section-title">Redes sociales, publicidad y ventas</h2>
+      <div class="grid2">
+        <div class="card"><h3>Redes sociales</h3><p><strong>Instagram:</strong> contenido visual. <strong>Facebook:</strong> información, promociones y atención a la comunidad.</p><ul><li>Beneficios ambientales.</li><li>Usos reales: casetas, gallineros, bodegas.</li><li>Proceso de fabricación.</li><li>Testimonios y promociones.</li></ul></div>
+        <div class="card"><h3>Campaña de ventas</h3><p>Campañas digitales y locales destacando que TABTAB es ecológico, económico y resistente. Canales: Facebook, Instagram, WhatsApp y publicidad boca a boca.</p></div>
+      </div>
+      <h3 style="margin:28px 0 12px;color:var(--verde)">Programa de promociones</h3>
+      <div class="campaign">
+        <div class="ad"><strong>Lanzamiento</strong><span>10% de descuento.</span></div>
+        <div class="ad"><strong>Compra más, paga menos</strong><span>Descuento por volumen.</span></div>
+        <div class="ad"><strong>Espacios frescos</strong><span>Promoción por aislamiento térmico.</span></div>
+        <div class="ad"><strong>Prepárate para lluvias</strong><span>Mensaje estacional.</span></div>
+        <div class="ad"><strong>Transforma tu espacio</strong><span>Antes y después.</span></div>
+        <div class="ad"><strong>Tiempo limitado</strong><span>Precio especial semanal.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Presupuesto publicitario sugerido</h2>
+      <div class="grid2">
+        <div class="card"><h3>Medios recomendados</h3><ul><li>Radio local: $5,000</li><li>Ferias y expos: $5,000</li><li>Volantes: $2,000</li><li>Redes sociales: $1,500</li></ul><p><strong>Total sugerido:</strong> $13,500 MXN mensuales.</p></div>
+        <div class="card"><h3>Estrategia</h3><p>La mejor combinación costo-beneficio para el inicio es radio, redes sociales, ferias y volantes. En etapa de crecimiento se puede escalar a espectaculares y televisión local.</p></div>
+      </div>
+    </section>
+
+    <section id="equipo">
+      <h2 class="section-title">Organigrama y recursos humanos</h2>
+      <div class="org">
+        <div class="node">Director general de administración<br>Lic. Rodrigo</div>
+        <div class="row"><div class="node">Subdirectores técnicos administrativos<br>Lic. Brandon · Lic. Atzel</div></div>
+        <div class="row"><div class="node">Recursos Humanos<br>Lic. Ricardo</div><div class="node">Ventas y Producción<br>Lic. Horus</div><div class="node">Marketing<br>Lic. Domenick</div></div>
+      </div>
+      <div class="grid" style="margin-top:24px">
+        <div class="card"><h3>Reclutamiento</h3><p>Se buscan personas responsables, con trabajo en equipo, comunicación y conciencia ambiental. Fuentes: redes sociales, escuelas y recomendaciones.</p></div>
+        <div class="card"><h3>Capacitaciones</h3><p>Inducción, producción y seguridad, ventas, marketing digital, administración, RH, valores y cultura organizacional.</p></div>
+        <div class="card"><h3>Reglamento</h3><p>Puntualidad, respeto, cuidado de recursos, limpieza, procesos ecológicos, seguridad, uso correcto de equipo y trato digno.</p></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 class="section-title">Cotiza tu proyecto</h2>
+      <div class="card">
+        <p>¿Construyes, remodelas o necesitas materiales sostenibles? TABTAB ofrece tablas ecológicas para proyectos rurales, ganaderos, negocios locales y estudiantes de arquitectura o ingeniería.</p>
+        <p><strong>Ubicación:</strong> Plaza 27 de Febrero, Villahermosa, Tabasco.</p>
+        <p><strong>Mensaje:</strong> Sé parte del cambio: de los residuos de Tabasco, construimos soluciones para Tabasco.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>TABTAB</h2>
+    <p>Paneles ecológicos · Innovación natural para un mundo mejor</p>
+  </footer>
+</body>
+</html>
